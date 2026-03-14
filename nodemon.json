@@ -1,0 +1,11 @@
+{
+  "watch": ["src"],
+  "ext": "ts,tsx,js,jsx,json",
+  "ignore": [
+    "node_modules",
+    ".next",
+    "public",
+    "prisma/migrations"
+  ],
+  "exec": "tsx src/server.ts"
+}
